@@ -1,0 +1,81 @@
+.menu-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.menu-shell {
+  width: min(560px, calc(100% - 32px));
+  padding: 48px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  backdrop-filter: blur(16px);
+  text-align: center;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.eyebrow {
+  letter-spacing: 0.55em;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-left: 0.55em;
+}
+
+h1 {
+  margin: 8px 0 4px;
+  font-size: clamp(3rem, 10vw, 5.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.07em;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 16px 0 34px;
+}
+
+.main-menu {
+  display: grid;
+  gap: 12px;
+}
+
+.menu-button {
+  width: 100%;
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,0.04);
+  color: var(--text);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.menu-button.primary {
+  background: var(--text);
+  color: #090b12;
+  font-weight: 800;
+}
+
+.menu-button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.menu-button span {
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  opacity: 0.5;
+}
+
+.menu-button:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.version {
+  margin: 26px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
